@@ -117,3 +117,6 @@ footer.site a:hover { color: #fff; }
   header.site .wrap { padding: 12px 0; }
   .game-head h3 { font-size: 22px; }
 }
+
+/* every gallery picture is the same 16:9 box */
+.gallery .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
