@@ -31,7 +31,7 @@ body {
 }
 a { color: var(--cyan); }
 a:hover { color: #fff; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 .wrap { width: min(1100px, 100% - 40px); margin: 0 auto; }
 
