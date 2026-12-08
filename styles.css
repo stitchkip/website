@@ -81,6 +81,7 @@ ul.features { padding-left: 0; list-style: none; margin: 20px 0 28px; }
 ul.features li { padding-left: 26px; position: relative; margin: 8px 0; }
 ul.features li::before { content: ""; position: absolute; left: 0; top: .55em; width: 12px; height: 12px; background: var(--cyan); clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); }
 .buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+.buttons.center { justify-content: center; }
 
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 40px; }
 
